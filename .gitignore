@@ -15,3 +15,5 @@ venv/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+notepad .gitignore
